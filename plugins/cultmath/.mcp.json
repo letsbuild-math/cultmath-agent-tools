@@ -2,7 +2,7 @@
   "mcpServers": {
     "cultmath": {
       "type": "http",
-      "url": "https://cultmath.com/mcp"
+      "url": "https://cultmath.com/mcp/claude"
     }
   }
 }
