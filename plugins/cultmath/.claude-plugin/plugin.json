@@ -1,7 +1,7 @@
 {
   "name": "cultmath",
-  "version": "1.0.0",
-  "description": "DEOS Open, a free, programmatic decision enablement operating system for executives and their agents: written standards an agent reads and follows. When a step needs evidence: free sourced research and frameworks, and fresh measurements that quote their price first.",
+  "version": "1.1.0",
+  "description": "DEOS Open, a free, programmatic decision enablement operating system for executives and their agents: written standards Claude reads and follows, plus free, sourced, dated research when a step needs evidence. Read-only: takes no payments.",
   "author": {
     "name": "CULT+MATH",
     "url": "https://cultmath.com"
@@ -14,7 +14,7 @@
     "research",
     "market-research",
     "sec-filings",
-    "ai-visibility",
+    "decision-standards",
     "mcp"
   ],
   "privacyPolicyUrl": "https://cultmath.com/privacy",

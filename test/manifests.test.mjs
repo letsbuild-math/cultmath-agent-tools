@@ -19,10 +19,13 @@ test('Claude Code marketplace and plugin: one plugin, one http server, a skill w
   assert.ok(m.name && m.owner?.name && m.plugins.length === 1);
   const p = j('plugins/cultmath/.claude-plugin/plugin.json');
   assert.equal(p.name, m.plugins[0].name);
-  assert.deepEqual(j('plugins/cultmath/.mcp.json').mcpServers.cultmath, { type: 'http', url: SERVER });
+  // Dec 14, 2026: the Claude plugin uses the read-only Claude edition. The directory does not list a plugin
+  // whose tools move money (review of Dec 13), so it never points at the full server with the paid runs.
+  assert.deepEqual(j('plugins/cultmath/.mcp.json').mcpServers.cultmath, { type: 'http', url: `${SERVER}/claude` });
   const skill = fs.readFileSync(new URL('../plugins/cultmath/skills/cultmath-evidence/SKILL.md', import.meta.url), 'utf8');
   assert.match(skill, /^---\nname: cultmath-evidence\ndescription: .{40,}\n---/);
-  assert.match(skill, /Never pay without the user's explicit approval/);
+  assert.doesNotMatch(skill, /run_|payment|pay without/i);
+  assert.ok(fs.existsSync(new URL('../plugins/cultmath/README.md', import.meta.url)), 'the plugin folder carries its own README');
 });
 
 test('the npm package ships none of the plugin files', () => {

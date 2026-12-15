@@ -1,13 +1,18 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "cultmath",
-  "owner": { "name": "CULT+MATH", "url": "https://cultmath.com" },
-  "metadata": { "description": "CULT+MATH for Claude: DEOS Open, the free operating system for executive decisions, plus the evidence connector and a skill for using both well." },
+  "owner": {
+    "name": "CULT+MATH",
+    "url": "https://cultmath.com"
+  },
+  "metadata": {
+    "description": "CULT+MATH for Claude: DEOS Open, the free operating system for executive decisions, plus free sourced research and a skill for using both well. Read-only."
+  },
   "plugins": [
     {
       "name": "cultmath",
       "source": "./plugins/cultmath",
-      "description": "DEOS Open, a free, programmatic decision enablement operating system for executives and their agents: written standards an agent reads and follows. When a step needs evidence: free sourced research and frameworks, and fresh measurements that quote their price first.",
+      "description": "DEOS Open, a free, programmatic decision enablement operating system for executives and their agents: written standards Claude reads and follows, plus free, sourced, dated research when a step needs evidence. Read-only: takes no payments.",
       "category": "research",
       "homepage": "https://cultmath.com/ai"
     }
